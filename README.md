@@ -1,9 +1,9 @@
 
 
 # Config decoder for AmneziaVPN links
+Decodes VPN config from link into readable json
 
-
-## Dependencies 
+## Dependencies
   - `baseenc` - base64url decoder
   - `pigz` - zlib decompression
 
